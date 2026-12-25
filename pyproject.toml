@@ -1,0 +1,9 @@
+[project]
+name = "cdc-event-stream-processor"
+version = "0.1.0"
+description = "Kafka-style CDC event stream materializer with LSN ordering, tombstones, DLQ, offset checkpointing, and idempotent replay."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+cdc-stream = "cdc_stream.cli:main"

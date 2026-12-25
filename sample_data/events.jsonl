@@ -1,0 +1,7 @@
+{"op": "c", "key": "ORD-1", "lsn": 100, "event_ts": "2026-12-20T10:00:00Z", "after": {"status": "new", "amount": 120.0}}
+{"op": "u", "key": "ORD-1", "lsn": 105, "event_ts": "2026-12-20T10:05:00Z", "after": {"status": "paid", "amount": 120.0}}
+{"op": "u", "key": "ORD-1", "lsn": 102, "event_ts": "2026-12-20T10:02:00Z", "after": {"status": "stale_pending", "amount": 120.0}}
+{"op": "c", "key": "ORD-2", "lsn": 106, "event_ts": "2026-12-20T10:06:00Z", "after": {"status": "new", "amount": 75.5}}
+{"op": "d", "key": "ORD-2", "lsn": 110, "event_ts": "2026-12-20T10:10:00Z", "after": null}
+{"op": "x", "key": "BAD-1", "lsn": 111, "event_ts": "2026-12-20T10:11:00Z", "after": {}}
+{not valid json
