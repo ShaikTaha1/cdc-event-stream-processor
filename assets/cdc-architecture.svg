@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="CDC Stream Materializer — LSN Ordering &amp; Tombstone Flow">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09101E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <marker id="fl-arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="260" rx="14" fill="url(#fbg)" stroke="#334155"/>
+  <text x="40" y="38" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">CDC Stream Materializer — LSN Ordering &amp; Tombstone Flow</text>
+  <text x="40" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94A3B8">Measured: 10,000 events in 130.9 ms (76,374 events/sec) · ADR-001 · v1.0.0</text>
+  
+  <g transform="translate(40, 94)">
+    <rect width="248" height="122" rx="10" fill="#0F1A2E" stroke="#38BDF8" stroke-width="1.6"/>
+    <rect x="0" y="0" width="5" height="122" rx="2.5" fill="#38BDF8"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8">STAGE 1</text>
+    <text x="18" y="58" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">JSONL Topic Log</text>
+    <text x="18" y="86" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">offset checkpointing &amp; replay</text>
+  </g>
+  <g transform="translate(330, 94)">
+    <rect width="248" height="122" rx="10" fill="#0F1A2E" stroke="#F87171" stroke-width="1.6"/>
+    <rect x="0" y="0" width="5" height="122" rx="2.5" fill="#F87171"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#F87171">STAGE 2</text>
+    <text x="18" y="58" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Schema &amp; DLQ</text>
+    <text x="18" y="86" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">isolate malformed c/u/d events</text>
+  </g>
+  <g transform="translate(620, 94)">
+    <rect width="248" height="122" rx="10" fill="#0F1A2E" stroke="#FBBF24" stroke-width="1.6"/>
+    <rect x="0" y="0" width="5" height="122" rx="2.5" fill="#FBBF24"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">STAGE 3</text>
+    <text x="18" y="58" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">LSN Guard</text>
+    <text x="18" y="86" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">drop stale updates &amp; keep tombstones</text>
+  </g>
+  <g transform="translate(910, 94)">
+    <rect width="248" height="122" rx="10" fill="#0F1A2E" stroke="#2DD4BF" stroke-width="1.6"/>
+    <rect x="0" y="0" width="5" height="122" rx="2.5" fill="#2DD4BF"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2DD4BF">STAGE 4</text>
+    <text x="18" y="58" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">State + Audit</text>
+    <text x="18" y="86" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">entity_state &amp; immutable history</text>
+  </g>
+  <line x1="288" y1="155" x2="326" y2="155" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#fl-arr)"/><line x1="578" y1="155" x2="616" y2="155" stroke="#F87171" stroke-width="2.2" marker-end="url(#fl-arr)"/><line x1="868" y1="155" x2="906" y2="155" stroke="#FBBF24" stroke-width="2.2" marker-end="url(#fl-arr)"/>
+</svg>

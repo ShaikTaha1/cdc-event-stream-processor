@@ -8,6 +8,10 @@ Zero-dependency Kafka-style **Change Data Capture (CDC)** stream consumer & mate
 
 ## Architecture
 
+<p align="center">
+  <img src="./assets/cdc-architecture.svg" alt="CDC Stream Materializer Architecture" width="100%" />
+</p>
+
 ```mermaid
 flowchart LR
     A["CDC Topic Log\n(events.jsonl)"] --> B["Offset Checkpoint\n& Schema Validator"]
