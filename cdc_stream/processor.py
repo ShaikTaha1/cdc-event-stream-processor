@@ -49,7 +49,7 @@ def _connect(db_path: Path) -> sqlite3.Connection:
 
 def consume_stream(events_path: Path, db_path: Path, topic: str = "orders.cdc") -> dict[str, Any]:
     conn = _connect(db_path)
-    stats = {"topic": topic, "applied": 0, "ignored_stale": 0, "dlq": 0, "skipped_checkpointed": 0}
+    stats: dict[str, Any] = {"topic": topic, "applied": 0, "ignored_stale": 0, "dlq": 0, "skipped_checkpointed": 0}
     try:
         row = conn.execute("SELECT last_offset FROM consumer_offsets WHERE topic = ?", (topic,)).fetchone()
         last_offset = int(row[0]) if row else -1
